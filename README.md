@@ -1,18 +1,10 @@
-# PEQ from AutoEQ compatible with HiByMusic Player 
+# PEQ from AutoEQ compatible with HiByMusic Player
+
+> 🎧 **Try the live app: [raal.app](https://raal.app)** — Search, preview, and export AutoEQ headphone profiles on any device. No downloads needed!
 
 This repository contains a collection of parametric EQ (PEQ) files converted from the AutoEQ GitHub repository by Jaakko Pasanen. All the PEQ files here can be readily imported into the HiByMusic Player app for an enhanced music listening experience.
 
 AutoEQ is a project for equalizing headphone frequency responses automatically and it achieves this by parsing frequency response measurements and producing equalization settings which correct the headphone to a neutral sound.
-<p float="left">
-<img src="https://github.com/o2rhkzqx/PEQ/assets/104969742/d3fe0acb-e10c-406a-8b40-aa42f0d2d4b9" alt="drawing" width="300" height="700"/>          
-<img src="https://github.com/o2rhkzqx/PEQ/assets/104969742/ba699953-1386-489e-8d48-99440e2e2efd" alt="drawing" width="300" height="700"/>                
-<img src="https://github.com/o2rhkzqx/PEQ/assets/104969742/cdd35e29-3974-41e8-b72f-fbcded12caf5" alt="drawing" width="300" height="700"/>
-</p>
-
-
-
-
-
 
 ## Visual Sound Profiles
 
@@ -33,8 +25,6 @@ Here are a few examples of sound profiles you might come across in the PEQ files
 3. Apply the imported PEQ preset to your headphones in the app settings.
 
 Note: Each PEQ file is named according to the headphone model it corresponds to.
-
-
 
 ## Acknowledgement
 
