@@ -1,6 +1,8 @@
 # PEQ from AutoEQ compatible with HiByMusic Player
 
 > 🎧 **Try the live app: [raal.app](https://raal.app)** — Search, preview, and export AutoEQ headphone profiles on any device. No downloads needed!
+>
+> ⚠️ **Why some profiles show "adjusted" in the app:** HiByMusic Player has strict parameter limits — Preamp: -9.00 to +2.00 dB, Frequency: 31 to 20,000 Hz, Q: 0.20 to 20.00, Gain: -9.00 to +9.00 dB, and only Low Shelf / Peaking / High Shelf filter types are supported. Some AutoEQ profiles exceed these ranges (e.g. gains above ±9 dB or frequencies below 31 Hz). When that happens, the app proportionally scales all gains and the preamp by the same factor to preserve the curve's shape, then clamps frequency and Q to the supported range. The "adjusted" badge tells you the export was tuned to fit HiBy's limits while keeping the intended sound signature as close as possible to the original.
 
 This repository contains a collection of parametric EQ (PEQ) files converted from the AutoEQ GitHub repository by Jaakko Pasanen. All the PEQ files here can be readily imported into the HiByMusic Player app for an enhanced music listening experience.
 
