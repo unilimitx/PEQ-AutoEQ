@@ -1,4 +1,4 @@
-# PEQ from AutoEQ compatible with HiByMusic Player
+# PEQ from AutoEQ compatible with HiByMusic Player, USB Audio Player Pro, Poweramp, Neutron Music Player etc.
 
 > 🎧 **Try the live app: [raal.app](https://raal.app)** — Search, preview, and export AutoEQ headphone profiles on any device. No downloads needed!
 >
